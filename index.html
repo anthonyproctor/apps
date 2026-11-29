@@ -1,0 +1,50 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Proctor Apps</title>
+<meta name="description" content="Install apps made by Anthony Proctor on Android TV, NVIDIA Shield and Google TV.">
+<style>
+  :root { color-scheme: dark; --bg:#0f1424; --card:#1a2238; --fg:#f2f4fa; --mute:#aab3c8; --accent:#f2b23a; --focus:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:22px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; padding:48px max(24px, 4vw); }
+  h1 { font-size:44px; margin:0 0 8px; }
+  p.lead { color:var(--mute); margin:0 0 36px; max-width:60ch; }
+  .app { display:flex; gap:32px; align-items:center; flex-wrap:wrap; background:var(--card); border-radius:24px; padding:32px; max-width:1100px; }
+  .app img { width:160px; height:160px; object-fit:contain; flex:none; }
+  .info { flex:1; min-width:260px; }
+  .info h2 { font-size:36px; margin:0 0 6px; }
+  .info p { margin:0 0 20px; color:var(--mute); }
+  a.btn { display:inline-block; background:var(--accent); color:#15110a; font-weight:700; font-size:30px; padding:18px 44px; border-radius:16px; text-decoration:none; border:4px solid transparent; }
+  a.btn:focus, a.btn:hover { outline:none; border-color:var(--focus); transform:scale(1.04); }
+  a.link { color:var(--fg); font-size:22px; margin-left:20px; }
+  a.link:focus { outline:3px solid var(--focus); outline-offset:4px; }
+  ol { color:var(--mute); max-width:70ch; padding-left:1.2em; }
+  footer { margin-top:40px; color:var(--mute); font-size:18px; }
+</style>
+</head>
+<body>
+<h1>Proctor Apps</h1>
+<p class="lead">Apps for Android TV, NVIDIA Shield and Google TV. Choose Install, then allow the install when Android asks.</p>
+
+<section class="app">
+  <img src="cats-eye.png" alt="Cats Eye logo, an amber cat's eye">
+  <div class="info">
+    <h2>Cats Eye</h2>
+    <p>A player for your own Xtream Codes TV service: live sports first, movies and shows, a guide with catch-up. It has no channels or content of its own; you sign in with your provider's server, username and password.</p>
+    <a class="btn" href="https://github.com/anthonyproctor/cats-eye/releases/latest/download/cats-eye.apk" autofocus>Install Cats Eye</a>
+    <a class="link" href="https://github.com/anthonyproctor/cats-eye">About and source</a>
+  </div>
+</section>
+
+<h2 style="font-size:30px;margin-top:40px">First time installing?</h2>
+<ol>
+  <li>Install the free Downloader app from your TV's app store.</li>
+  <li>Open Downloader and type <strong>anthonyproctor.github.io/apps</strong>, then Go.</li>
+  <li>Choose Install Cats Eye. If Android asks, allow Downloader to install unknown apps, then choose Install again.</li>
+  <li>Open Project Cats Eye from your apps and sign in with your own service.</li>
+</ol>
+<footer>A Doersam / Proctor Production</footer>
+</body>
+</html>
