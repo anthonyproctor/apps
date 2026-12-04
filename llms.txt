@@ -1,0 +1,29 @@
+# Proctor Apps: Cats Eye
+
+> Cats Eye is a TV app for Amazon Fire TV (Firestick), Android TV, NVIDIA Shield and Google TV. It plays live TV, movies and shows from an IPTV service the viewer already has (Xtream Codes login: server, username, password). It does not include any channels or logins of its own. On the TV home screen it is labeled "Project Cats Eye".
+
+## Install
+1. Install the free Downloader app from the TV's app store.
+2. Fire TV or Firestick only: Settings > My Fire TV > About, click the device name 7 times to turn on Developer Options. Then Settings > My Fire TV > Developer Options > Install unknown apps, and turn it on for Downloader.
+3. Open Downloader, type anthonyproctor.github.io/apps and press Go.
+4. Choose Install Cats Eye, then Install again when the TV asks.
+Direct file if the page won't load: https://github.com/anthonyproctor/cats-eye/releases/latest/download/cats-eye.apk
+
+## First time
+- Sign in: server, username and password from the IPTV service. "Sign in with your phone" shows a QR code; scan it and type on the phone (phone must be on the same Wi-Fi as the TV).
+- Top bar: Home, Movies, Shows, Live, plus Search and Settings. The TV guide and live sports are inside Live. Back goes up to the top bar.
+- Watch: select and press OK. On live TV, Up and Down change channel.
+- Hold OK on anything for options: Add to Favorites (channels), My List (movies and shows).
+- Search has a Voice button.
+- Audio language and subtitles: hold OK while something plays.
+- Profiles: Settings > Profiles and sync. Each person gets their own favorites, My List and Continue Watching; the app asks "Who's watching?" on open.
+
+## Troubleshooting
+- Downloader isn't allowed to install: turn on Install unknown apps for Downloader (see Install step 2).
+- Wrong login, inactive account, or stream in use on another device: the app says which one and offers Retry. Check the login with the IPTV service.
+- A channel won't play: try another channel; the service may be down. Closing and reopening the app also helps.
+- Updates: open the install page in Downloader again and choose Install; it installs over the old version and keeps your settings.
+
+## Links
+- Install page: https://anthonyproctor.github.io/apps/
+- Source and releases: https://github.com/anthonyproctor/cats-eye
