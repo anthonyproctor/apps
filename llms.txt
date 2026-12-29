@@ -5,7 +5,7 @@
 ## Install
 1. Install the free Downloader app from the TV's app store.
 2. Fire TV or Firestick only: Settings > My Fire TV > About, click the device name 7 times to turn on Developer Options. Then Settings > My Fire TV > Developer Options > Install unknown apps, and turn it on for Downloader.
-3. Open Downloader, type anthonyproctor.github.io/apps and press Go.
+3. Open Downloader, type the code 4360311 (or anthonyproctor.github.io/apps) and press Go.
 4. Choose Install Cats Eye, then Install again when the TV asks.
 Direct file if the page won't load: https://github.com/anthonyproctor/cats-eye/releases/latest/download/cats-eye.apk
 
@@ -22,7 +22,7 @@ Direct file if the page won't load: https://github.com/anthonyproctor/cats-eye/r
 - Downloader isn't allowed to install: turn on Install unknown apps for Downloader (see Install step 2).
 - Wrong login, inactive account, or stream in use on another device: the app says which one and offers Retry. Check the login with the IPTV service.
 - A channel won't play: try another channel; the service may be down. Closing and reopening the app also helps.
-- Updates: open the install page in Downloader again and choose Install; it installs over the old version and keeps your settings.
+- Updates: open the install page in Downloader again (code 4360311) and choose Install; it installs over the old version and keeps your settings.
 
 ## Links
 - Install page: https://anthonyproctor.github.io/apps/
