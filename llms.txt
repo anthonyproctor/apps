@@ -27,3 +27,4 @@ Direct file if the page won't load: https://github.com/anthonyproctor/cats-eye/r
 ## Links
 - Install page: https://anthonyproctor.github.io/apps/
 - Source and releases: https://github.com/anthonyproctor/cats-eye
+- Privacy: https://anthonyproctor.github.io/apps/privacy.html

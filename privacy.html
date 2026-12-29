@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Cats Eye Privacy</title>
+<meta name="description" content="What Cats Eye keeps, where it keeps it, and how to delete it.">
+<style>
+  :root { color-scheme: dark; --bg:#0f1424; --card:#1a2238; --fg:#f2f4fa; --mute:#aab3c8; --accent:#f2b23a; --focus:#ffffff; }
+  * { box-sizing: border-box; }
+  body { margin:0; background:var(--bg); color:var(--fg); font:22px/1.45 -apple-system, "Segoe UI", Roboto, sans-serif; padding:48px max(24px, 4vw); }
+  h1 { font-size:44px; margin:0 0 8px; }
+  p.lead { color:var(--mute); margin:0 0 36px; max-width:60ch; }
+  .app { display:flex; gap:32px; align-items:center; flex-wrap:wrap; background:var(--card); border-radius:24px; padding:32px; max-width:1100px; }
+  .app img { width:160px; height:160px; object-fit:contain; flex:none; }
+  .info { flex:1; min-width:260px; }
+  .info h2 { font-size:36px; margin:0 0 6px; }
+  .info p { margin:0 0 20px; color:var(--mute); }
+  a.btn { display:inline-block; background:var(--accent); color:#15110a; font-weight:700; font-size:30px; padding:18px 44px; border-radius:16px; text-decoration:none; border:4px solid transparent; }
+  a.btn:focus, a.btn:hover { outline:none; border-color:var(--focus); transform:scale(1.04); }
+  a.link { color:var(--fg); font-size:22px; margin-left:20px; }
+  a.link:focus { outline:3px solid var(--focus); outline-offset:4px; }
+  ol { color:var(--mute); max-width:70ch; padding-left:1.2em; }
+  footer { margin-top:40px; color:var(--mute); font-size:18px; }
+  main { max-width:70ch; }
+  main h2 { font-size:30px; margin:36px 0 8px; }
+  main li { margin:0 0 10px; }
+  main a { color:var(--accent); overflow-wrap:anywhere; }
+  main a:focus { outline:3px solid var(--focus); outline-offset:4px; }
+</style>
+</head>
+<body>
+<h1>Cats Eye Privacy</h1>
+<p class="lead">Updated December 29, 2026</p>
+<main>
+<p><strong>The short version:</strong> Cats Eye has no ads and no tracking, and we don't get any of your information. There's no Cats Eye account, and we don't run a server that your TV reports to.</p>
+
+<h2>What stays at home</h2>
+<p>Your TV service login, profiles, PINs, favorites and watch history are kept on your TV. If you turn on syncing between your TVs, they also go to the hub you set up in your own home. Your login goes to your TV service too, because that's how it lets you watch.</p>
+
+<h2>Google Drive sync</h2>
+<p>This is optional, and it's still being tested, so most people won't see it yet. It keeps your lists the same on all your TVs, even away from home.</p>
+<ul>
+  <li><strong>What it saves:</strong> profile names and pictures, whether a profile has a PIN, favorites, saved movies and shows, what you've watched and where you stopped, your teams, and how you've set up your screens. It also saves a scrambled code that tells the app which TV service your spot in a show came from. The code doesn't show your username or password. While we test, it may only save a practice file.</li>
+  <li><strong>Where it goes:</strong> into your own Google Drive, straight from your TV. We can't see it.</li>
+  <li><strong>What Cats Eye can see:</strong> only the files it makes there. It can't open anything else in your Drive.</li>
+  <li><strong>Your Google account:</strong> the TV shows which email you signed in with. It keeps the sign-in on the TV, locked with Android's own key storage. It never sees your Google password.</li>
+  <li><strong>What never goes to Google:</strong> your TV service login and your PINs.</li>
+</ul>
+<p>We don't sell this information, use it for ads, use it to train AI or let anybody read it. Cats Eye's use of information received from Google APIs follows the <a href="https://developers.google.com/terms/api-services-user-data-policy">Google API Services User Data Policy</a>, including the Limited Use requirements.</p>
+
+<h2>How to stop it and delete it</h2>
+<ul>
+  <li>Take away Cats Eye's access any time at <a href="https://myaccount.google.com/connections">myaccount.google.com/connections</a>. Syncing stops, and your TVs keep their own lists.</li>
+  <li>Delete the Cats Eye files from your Google Drive like any other file, then empty the trash.</li>
+  <li>Removing the app from a TV deletes what it kept on that TV.</li>
+</ul>
+
+<h2>Other places the app connects to</h2>
+<p>To show you things, the app asks other services for information: scores and team logos from ESPN, artwork and details from TMDB, ratings from IMDb, lists from Netflix and Wikipedia, and updates from GitHub. If you set up subtitles, it also asks OpenSubtitles. Like any website, they can see your internet address and what was asked for. Cats Eye doesn't send them your name, your TV service login or your watch history. If you give the app an account or key for one of them, it's only used with that service.</p>
+
+<h2>Questions</h2>
+<p>Ask on the <a href="https://github.com/anthonyproctor/cats-eye/issues">Cats Eye page on GitHub</a>. Anyone can read what's posted there, so please leave out logins and anything private. If this page changes, the date at the top changes too.</p>
+<p><a href="./">Back to Cats Eye</a></p>
+</main>
+<footer>A Doersam / Proctor Production</footer>
+</body>
+</html>
